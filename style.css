@@ -1,0 +1,121 @@
+body{
+
+  background-color: #FFF9AF;
+}
+
+.d-block{
+  border-radius: 350px;
+}
+.para{
+  text-align: center;
+  height: 50px;
+  padding-top:50px ;
+  padding-bottom: 300px;
+}
+#about{
+  text-align: center;
+}
+.pb-2{
+  text-align: center;
+}
+.sk{
+  text-align: center;
+  padding-top: 50px;
+}
+.html{
+  height: 200px;
+  width: 200px;
+}
+
+.css{
+  height: 200px;
+  width: 200px;
+}
+.js{
+  height: 200px;
+  width: 200px;
+  border-radius: 80px;
+}
+.sql{
+  height: 200px;
+  width: 200px;
+}
+.react{
+  height: 200px;
+  width: 200px;
+}
+.python{
+  height: 200px;
+  width: 200px;
+}
+.proj{
+  text-align: center;
+}
+.card-group{
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.g-3{
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.ame{
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+.same{
+  font-family: Arial, sans-serif;
+  background: #FFDE63;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.con{
+  text-align: center;
+  padding-top: 30px;
+}
+.contact-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  width: 350px;
+  justify-content: center;
+}
+
+.contact-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #0056b3;
+}
+
+#responseMsg {
+  text-align: center;
+  margin-top: 15px;
+  color: green;
+}
